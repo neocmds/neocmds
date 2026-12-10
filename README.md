@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=rathoretaruncodes&color=CFB53B)
+![](https://komarev.com/ghpvc/?username=neocmds&color=CFB53B)
 
 ## 🛠️ Current Tech Stack
 
