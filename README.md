@@ -4,18 +4,15 @@
 
 Forward Deployed Engineer.
 
-I work at the intersection of engineering and real-world problems — turning ambiguous requirements into shipped, production-ready systems.
+I work close to real problems — understanding messy requirements, building the right solution, and shipping it into production.
 
-## What I Do
+## What I do
 
-- Embed with stakeholders to understand problems and define technical solutions
-- Build integrations, data pipelines, and internal tools that fit into existing systems
-- Prototype quickly, then harden what works into reliable production workflows
-- Own delivery end-to-end, from discovery through deployment and iteration
+- Work with stakeholders to turn ambiguous problems into clear technical plans
+- Build and integrate systems that fit into existing workflows
+- Prototype fast, then harden what works into reliable production software
+- Own delivery end-to-end: discovery, implementation, deployment, and iteration
 
-## Tech Stack
+## How I work
 
-- **Languages:** Python, TypeScript, SQL
-- **Backend & Integrations:** Node.js, REST APIs, webhooks, system integrations
-- **Frontend:** React, Next.js
-- **Data & Infrastructure:** PostgreSQL, Docker, Linux, Git, CI/CD
+I like owning the whole loop — from understanding the problem to shipping something people actually use. I care about practical solutions, clear communication, and leaving systems easier to run than I found them.
