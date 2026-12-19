@@ -6,13 +6,16 @@ Forward Deployed Engineer.
 
 I work at the intersection of engineering and real-world problems — turning ambiguous requirements into shipped, production-ready systems.
 
-## 🛠️ Current Tech Stack
+## What I Do
 
-- **Languages:** JavaScript, TypeScript, Java
-- **Frameworks and Libraries:** Next.js, React.js, Hono, Node.js, Express.js, WS(WebSockets), WebRTC, Tailwind CSS
-- **Databases and ORMs:** PostgreSQL, MongoDB, Prisma, Mongoose
-- **Developer Tools:** Docker, Hoppscotch, Postman, Git, VSCode
+- Embed with stakeholders to understand problems and define technical solutions
+- Build integrations, data pipelines, and internal tools that fit into existing systems
+- Prototype quickly, then harden what works into reliable production workflows
+- Own delivery end-to-end, from discovery through deployment and iteration
 
-## 📈 GitHub Contribution Graph
+## Tech Stack
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=neocmds&theme=react&hide_title=true&line=CFB53B&point=CFB53B)
+- **Languages:** Python, TypeScript, SQL
+- **Backend & Integrations:** Node.js, REST APIs, webhooks, system integrations
+- **Frontend:** React, Next.js
+- **Data & Infrastructure:** PostgreSQL, Docker, Linux, Git, CI/CD
