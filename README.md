@@ -1,5 +1,11 @@
 ![](https://komarev.com/ghpvc/?username=neocmds&color=CFB53B)
 
+# Neo R
+
+Forward Deployed Engineer.
+
+I work at the intersection of engineering and real-world problems — turning ambiguous requirements into shipped, production-ready systems.
+
 ## 🛠️ Current Tech Stack
 
 - **Languages:** JavaScript, TypeScript, Java
